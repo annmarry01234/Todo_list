@@ -1,0 +1,152 @@
+
+.h1{
+  font-family: cursive;
+  font-style: italic;
+  color: rgb(240, 239, 241);
+  font:bolder;
+  text-align: center;
+  display: flex;            
+  justify-content: center;   
+  align-items: center;
+  margin-top: -330px;    
+  margin-left: 500px;
+  background-attachment: fixed; 
+}
+.add {
+  background-color:rgb(38, 100, 119); 
+  color: white;
+  padding: 8px 16px;
+  margin-left: 8px;
+  border: whitesmoke;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s, transform 0.2s;
+  gap : 10px
+}
+
+.add:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+.delete:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+.clone:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+.edit:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+.add:active {
+  background-color: #3e8e41;
+  transform: scale(0.98);
+}
+
+.delete{
+  padding: 5px;
+  color : rgb(255, 255, 255);
+  gap:10px;
+  background-color :rgb(38, 100, 119);
+  position:200px;
+}
+
+.edit{
+  padding: 5px;
+  color : rgb(255, 255, 255);
+  background-color :rgb(38, 100, 119);
+  position:100px;
+}
+.clone{
+  padding: 5px;
+  color : rgb(255, 255, 255);
+  background-color :rgb(38, 100, 119);
+  position:100px;
+}
+.input{
+  align-items: center;
+  position: center;
+  justify-content: center;
+  display:flex;
+  gap:10px;
+  background-color: rgb(177, 219, 247);
+  border-radius:5px;
+  color:black;
+}
+.main-container {
+  display: flex;
+  gap: 40px; /* space between input section and list */
+  padding: 20px;
+}
+
+.lhs {
+  display: flex;
+  flex-direction: row;
+  gap: 20px; 
+  margin-left: 300px;
+}
+
+.rhs {
+  flex: 1;  
+}
+.list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+  background-color: rgb(177, 219, 247);
+  padding:5px;
+  border-radius: 10px;
+  color :rgb(9, 10, 10);
+  font-family: cursive;
+}
+
+.buttons {
+  display: flex;
+  gap: 5px;
+}
+.app-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 100px;
+  padding: 20px;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url('./bg2.png');   /* your image */
+  background-size: cover;              /* fill screen */
+  background-repeat: no-repeat;        /* prevent repetition */
+  background-position: center center;         /* center image */
+  background-attachment: fixed;        /* keep fixed while scrolling */
+  font-family: cursive;
+  image-rendering: crisp-edges;
+  image-rendering: -webkit-optimize-contrast;
+}
+.asc{
+  margin-right:5px;
+}
+.desc{
+  margin-right:10px;
+}
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:20px;
+}
+
+  
+
+  
+  
